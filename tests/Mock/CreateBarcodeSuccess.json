@@ -1,0 +1,26 @@
+{
+    "response": {
+        "responseCode": "STA-100",
+        "responseMessage": "Kayit islemi basarili",
+        "barcodeList": [
+            {
+                "senderTitle": "TEST FIRMA A.S.",
+                "trackingNumber": "M000006",
+                "transactionDate": "2024-01-15 10:30:00",
+                "waybillNumber": "22765482",
+                "recipientBranchName": "ANADOLU",
+                "senderBranchName": "AVRUPA",
+                "shippingType": "KARGO",
+                "recipientTitle": "EMRAH AYKAT",
+                "recipientAdress": "KUSTEPE MAH. MECIDIYEKOY YOLU CAD. TRUMP TOWERS KU",
+                "recipientCity": "ISTANBUL",
+                "recipientArea": "SISLI",
+                "operation1": "RUT-11",
+                "operation2": null,
+                "quantity": 1,
+                "barcode": "1-824490000100001358",
+                "zplContent": "^XA\n^FS\n^CF0,50\n^FWB\n^FO95,120\n^FDRUT-11^FS\n^XZ"
+            }
+        ]
+    }
+}
